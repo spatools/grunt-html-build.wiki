@@ -141,7 +141,7 @@ There 5 types of processors:
 	* append partials from configuration to dest file.
  * [process][doc-process]
 	* process grunt template on the block.
- * [remove][doc-reuse]
+ * [remove][doc-remove]
 	* it will erase the whole block.
 
 [grunt]: https://github.com/gruntjs/grunt
