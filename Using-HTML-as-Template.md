@@ -1,7 +1,3 @@
-# grunt-html-build
-
-## Using HTML as Template
-
 When using grunt-html-build, you can make some parts of HTML files to be processed as grunt template.
 You can use values from config and from htmlbuild's option's data as globals.
 
