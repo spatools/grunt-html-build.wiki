@@ -1,7 +1,3 @@
-# grunt-html-build
-
-## Task Options
-
 grunt-html-build is a multi task grunt plugin, so it's possible to configure differents targets within htmlbuild tag.
 
 ### Example
