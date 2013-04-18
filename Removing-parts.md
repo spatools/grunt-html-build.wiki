@@ -1,7 +1,3 @@
-# grunt-html-build
-
-## Removing parts
-
 When using grunt-html-build, you can generate a HTML page which remove some dev parts.
 
 ### index.html
