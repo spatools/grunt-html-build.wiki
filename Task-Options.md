@@ -124,3 +124,11 @@ True to beautify HTML result
  **default:** false
 
 Log an alert in console if some optional tags are not rendered
+
+### options.parseTag
+ **type:** string |
+ **optional** |
+ **default:** 'build'
+
+Specify the html-build tag name, default is 'build'.
+Format : <!-- {options.parseTag}:{scripts|styles|sections|process|remove} [name] -->
