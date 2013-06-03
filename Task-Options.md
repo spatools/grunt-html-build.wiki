@@ -111,6 +111,20 @@ scripts: {
 <!-- /build -->
 ```
 
+### options.prefix
+ **type :** string |
+ **optional** |
+ **default:** null
+
+Append this prefix to all paths in script and style references.
+
+### options.replace
+ **type :** bool |
+ **optional** |
+ **default:** false
+
+True to replace src file instead of creating a new file.
+
 ### options.beautify
  **type :** bool |
  **optional** |
