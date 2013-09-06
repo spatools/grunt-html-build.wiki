@@ -118,6 +118,13 @@ scripts: {
 
 Append this prefix to all paths in script and style references.
 
+### options.relative
+ **type :** string |
+ **optional** |
+ **default:** true
+
+Make generated path relative to dest path. If this arguments is specified with false value, generated paths will be written as you configure in your Gruntfile.
+
 ### options.replace
  **type :** bool |
  **optional** |
