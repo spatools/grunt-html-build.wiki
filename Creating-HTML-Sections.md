@@ -42,6 +42,6 @@ grunt.initConfig({
 });
 ```
 
-After grunt build, created index.html will contains any files in views and tmpl directories.
+After grunt build process the index.html file will contain files in views and template directories.
 
 Useful to create a main layout file and cut your work in little files.
