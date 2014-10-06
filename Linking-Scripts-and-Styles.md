@@ -8,8 +8,8 @@ Let's take an application directory like this :
     * module1.js 
     * module2.js 
  * libs
-    * lib1.html 
-    * lib2.html 
+    * lib1.js 
+    * lib2.js 
  * css
     * lib1.css 
     * lib2.css 
