@@ -44,7 +44,7 @@ grunt.initConfig({
 	<body>
 		<div> ... </div>
 		<p> ... </p>
-                <p class="prod-only"></p>
+		<p class="prod-only"></p>
 	</body>
 </html>
 ```
