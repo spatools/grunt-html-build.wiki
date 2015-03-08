@@ -45,6 +45,12 @@ Let's take an application directory like this :
 			start();
 		</script>
 		<!-- /build -->
+                <!-- build:script inline noprocess main -->
+		<script type="text/javascript">
+			start();
+		</script>
+		<!-- /build -->
+
 	</body>
 </html>
 ```
@@ -95,6 +101,11 @@ Moreover, some tags have the argument *inline* specified. It specify that this t
 		<script type="text/javascript" src="app/module2.js"></script>
 		<script type="text/javascript">
 			// content of main.js
+		</script>
+		<script type="text/javascript">
+			// content of main.js without underscore templating.
+                        // <%= %> tags will not be parsed.
+                        // Useful when trying to include inlined version of lodash or underscore
 		</script>
 	</body>
 </html>
