@@ -57,7 +57,7 @@ Specify output directory to create results in
  **type:** object |
  **required**
 
-Additionnal Options
+Additional Options
 
 ### options.scripts, options.styles, options.sections
  **type:** object |
@@ -146,10 +146,18 @@ True to beautify HTML result
 
 Log an alert in console if some optional tags are not rendered
 
+### options.allowUnknownTags
+ **type :** bool |
+ **optional** |
+ **default:** false
+
+Do not fail the task if the parser meet unknown tags. 
+Useful when working with `grunt-usemin`.
+
 ### options.parseTag
  **type:** string |
  **optional** |
  **default:** 'build'
 
 Specify the html-build tag name, default is 'build'.
-Format : <!-- {options.parseTag}:{scripts|styles|sections|process|remove} [name] -->
+Format : <!-- {options.parseTag}:{scripts|styles|sections|process|remove} {name} [attributes] -->
