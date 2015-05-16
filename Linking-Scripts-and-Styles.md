@@ -27,7 +27,7 @@ Let's take an application directory like this :
 		<link type="text/css" rel="stylesheet" href="/path/to/debug/lib1.css" />
 		<link type="text/css" rel="stylesheet" href="/path/to/debug/lib2.css" />
 		<!-- /build -->
-		<!-- build:style inline app -->
+		<!-- build:style inline app [media="screen and (max-width: 480px)"] -->
 		<link type="text/css" rel="stylesheet" href="/path/to/debug/app.css" />
 		<!-- /build -->
 	</head>
@@ -39,6 +39,8 @@ Let's take an application directory like this :
 		<!-- build:script app -->
 		<script type="text/javascript" src="/path/to/debug/module1.js"></script>
 		<script type="text/javascript" src="/path/to/debug/module2.js"></script>
+		<!-- /build -->
+		<!-- build:script main [defer] -->
 		<!-- /build -->
 		<!-- build:script inline main -->
 		<script type="text/javascript">
@@ -83,14 +85,13 @@ grunt.initConfig({
 ### Result
 
 After grunt build, created index.html will contains links to files specified in options.
-Moreover, some tags have the argument *inline* specified. It specify that this tags must render the content of files directly in the result HTML
 
 ```html
 <html>
 	<head>
 		<link type="text/css" rel="stylesheet" href="css/lib1.css" />
 		<link type="text/css" rel="stylesheet" href="css/lib2.css" />
-		<style>
+		<style media="screen and (max-width: 480px)">
 			.content-of-app.css {}
 		</style>
 	</head>
@@ -99,6 +100,7 @@ Moreover, some tags have the argument *inline* specified. It specify that this t
 		<script type="text/javascript" src="libs/lib2.js"></script>
 		<script type="text/javascript" src="app/module1.js"></script>
 		<script type="text/javascript" src="app/module2.js"></script>
+		<script type="text/javascript" src="app/main.js" defer></script>
 		<script type="text/javascript">
 			// content of main.js
 		</script>
@@ -110,3 +112,10 @@ Moreover, some tags have the argument *inline* specified. It specify that this t
 	</body>
 </html>
 ```
+
+### Tag options
+
+* __optional__: Specifies that the tag can be omited from configuration. If not specified and no configuration exists for this particular tag. The task will fail.
+* __inline__: Specifies that the tag must render the content of files directly in the resulting HTML.
+* __noprocess__: Specifies that the tag content must not be processed by grunt.js templating engine. Must be used with __inline__.
+* __[attributes]__: Specifies attributes that will be added to the resultings tags.
