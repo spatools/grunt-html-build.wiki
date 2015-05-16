@@ -163,32 +163,3 @@ There 5 types of processors:
 [doc-remove]: https://github.com/spatools/grunt-html-build/wiki/Removing-parts
 [doc-reuse]: https://github.com/spatools/grunt-html-build/wiki/Creating-reusable-HTML-Layout-Template
 
-## Release History
-* 0.1.0 Initial Release
-* 0.1.1 Cleaning, adding optional tags, using js-beautify
-* 0.1.2 Adding expand options to tags paths and write docs
-* 0.1.3 Fixing nodejs dependencies
-* 0.1.4 Fixing nodejs dependencies
-* 0.1.5 Optimize src loop / Fix js-beautify options
-* 0.1.6 Allow build tag customization
-* 0.2.0 
-	* Fix and optimisation
-	* Allow replacing src file by built file
-	* Allow filename in dest path
-	* Allow prefixing src files
-* 0.2.1 Allow non relative file names + per file tag parameter
-* 0.2.2 Fix issue in options.relative
-* 0.3.0
-	* Fix issue when building multiple html files using custom file globbing
-	* Allow sub parameters in all options paths
-* 0.3.1
-    * Fix issue when using prefix on Windows environment
-* 0.3.2
-    * Update js-beautify dependency to 1.4.2
-    * Remove peerDependencies to avoid versions conflict
-* 0.4.0
-    * Fix bug in prefix option
-    * Allow recursive build using section processor
-* 0.4.1
-    * Fix prefix's ability to contain //, as in https://
-    * Add a new recursive option which can be added to section tag.
