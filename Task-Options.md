@@ -132,6 +132,13 @@ Make generated path relative to dest path. If this arguments is specified with f
 
 True to replace src file instead of creating a new file.
 
+### options.keepTags
+ **type:** boolean |
+ **optional** |
+ **default:** false
+
+True to keep `htmlbuild` special tags after HTML compilation.
+
 ### options.beautify
  **type :** bool |
  **optional** |
