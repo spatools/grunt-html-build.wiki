@@ -1,5 +1,3 @@
-# grunt-html-build
-
 When using grunt-html-build, you can generate a HTML page which replace debug scripts and style links by production ones.
 
 Let's take an application directory like this :
