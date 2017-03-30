@@ -118,6 +118,13 @@ scripts: {
 
 Append this prefix to all paths in script and style references.
 
+### options.suffix
+ **type :** string, function |
+ **optional** |
+ **default:** null
+
+Append this suffix to to CSS and JS files. Could be a `function(filename, url)` which return a string. The result will be appended to the URL in the form `{url}?{suffix}`
+
 ### options.relative
  **type :** string |
  **optional** |
@@ -194,3 +201,10 @@ Useful when working with `grunt-usemin`.
 
 Specify the html-build tag name, default is 'build'.
 Format : <!-- {options.parseTag}:{scripts|styles|sections|process|remove} {name} [attributes] -->
+
+### options.EOL
+ **type:** string |
+ **optional** |
+ **default:** *autodectect*
+
+Force output EOL. If not specified, it will be detected from the input file.
