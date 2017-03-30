@@ -1,7 +1,3 @@
-# grunt-html-build
-
-## Creating reusable HTML Layout Template
-
 When using grunt-html-build, you can reuse same HTML layout template between multiple projects. 
 But when creating reusable HTML layout template, you must take care of some things :
 
